@@ -1,46 +1,40 @@
-# RISC-V Assembly Algorithms and Low-Level Programming Portfolio
-riscv-assembly-programming-labs/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── lab02-data-transfer-and-control-flow/
-│   ├── README.md
-│   ├── src/
-│   │   ├── arithmetic_operations.s
-│   │   ├── array_operations.s
-│   │   ├── factorial_iterative.s
-│   │   └── bit_manipulation.s
-│   ├── results/
-│   │   ├── factorial_output.png
-│   │   └── memory_output.png
-│   └── report/
-│       └── lab02-summary.pdf
-│
-├── lab03-procedures-and-sorting/
-│   ├── README.md
-│   ├── src/
-│   │   ├── gcd_euclidean.s
-│   │   ├── BubbleSort.S
-│   │   └── quick_sort.s
-│   ├── results/
-│   │   ├── gcd_output.png
-│   │   ├── bubble_sort_memory.png
-│   │   └── quick_sort_memory.png
-│   └── report/
-│       └── lab03-summary.pdf
-│
-└── lab04-calling-conventions/
-    ├── README.md
-    ├── src/
-    │   ├── ex1_fixed.s
-    │   ├── ex2_recursive_power_fixed.s
-    │   └── ex3_caller_saved_fixed.s
-    ├── results/
-    │   ├── ex1_zero_warnings.png
-    │   ├── ex2_output_1024.png
-    │   └── ex3_output_1024.png
-    └── report/
-        └── lab04-summary.pdf
+# RISC-V Assembly Programming Labs
 
+This repository contains a collection of RISC-V assembly language
+programs developed and tested using the Venus simulator.
+
+The work is organized into three labs, progressing from basic memory
+operations and control flow to sorting algorithms, recursive procedures,
+stack management, and RISC-V calling conventions.
+
+---
+
+## Tools and Technologies
+
+- RISC-V RV32 Assembly Language
+- Venus RISC-V Simulator
+- Git and GitHub
+
+---
+
+## Repository Structure
+
+```text
+RISC-V-Assembly-Labs/
+│
+├── Lab-02/
+│   ├── memcheck_demo.s
+│   ├── array_lookup.s
+│   ├── array_partition.s
+│   ├── factorial.s
+│   └── bit_manipulation.s
+│
+├── Lab-03/
+│   ├── gcd_euclidean.s
+│   ├── BubbleSort.S
+│   └── quick_sort.s
+│
+└── Lab-04/
+    ├── calling_convention_ex1.s
+    ├── recursive_power_s_register.s
+    └── recursive_power_t_register.s
